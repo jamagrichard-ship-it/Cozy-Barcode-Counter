@@ -1,0 +1,6 @@
+{
+  "name": "Cozy Stock Counter",
+  "description": "Hand-drawn kawaii pastel barcode stock counter with cat meow scan sound, handwritten signatures, and PDF/Excel report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

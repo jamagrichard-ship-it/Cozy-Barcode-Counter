@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Cozy Stock Counter</string>
+    <string name="camera_permission_approved">Camera Permission Approved</string>
+    <string name="camera_permission_needed">Tap to Enable Camera</string>
+    <string name="scan_barcode_header">Scan Barcode / GTIN</string>
+    <string name="export_stock_report">Export Stock Report</string>
+    <string name="export_pdf_title">Export PDF</string>
+    <string name="export_pdf_subtitle">With Cute Design &amp; Features\n(Title, Date, Signatures &amp; 3 Columns)</string>
+    <string name="export_excel_title">Export Excel</string>
+    <string name="export_excel_subtitle">Plain 3-Column Table\n(Barcode, Remarks, Quantity)</string>
+    <string name="remarks_default_hint">Defaults to Barcode if empty</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign Out</string>
+</resources>
